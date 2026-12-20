@@ -15,5 +15,6 @@ On first launch (ad-hoc signed open-source builds), approve via **System Setting
 
 ## Upgrade
 ```bash
-brew upgrade --cask basictimer ringbar
+brew upgrade --cask mustafasahin0/tap/basictimer
+brew upgrade --cask mustafasahin0/tap/ringbar
 ```
