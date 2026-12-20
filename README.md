@@ -4,8 +4,10 @@ Homebrew tap for [BasicTimer](https://github.com/mustafasahin0/BasicTimer) — a
 
 ## Install
 ```bash
-brew install --cask --no-quarantine mustafasahin0/tap/basictimer
+brew install --cask mustafasahin0/tap/basictimer
 ```
+
+On first launch (ad-hoc signed open-source build), approve it via **System Settings → Privacy & Security → Open Anyway**.
 
 ## Upgrade
 ```bash

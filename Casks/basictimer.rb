@@ -18,7 +18,7 @@ cask "basictimer" do
 
   caveats <<~EOS
     BasicTimer is an open-source, ad-hoc signed app (not notarized with Apple).
-    If macOS Gatekeeper blocks first launch, install with `--no-quarantine` or run:
-      xattr -cr /Applications/BasicTimer.app
+    On first launch, approve it via System Settings → Privacy & Security → Open Anyway
+    (or right-click BasicTimer.app → Open).
   EOS
 end
