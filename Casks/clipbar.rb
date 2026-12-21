@@ -1,6 +1,6 @@
 cask "clipbar" do
-  version "1.0.0"
-  sha256 "7d487f6935091bd48a3282cae9732eb19bf1a572d26c566034c43eae1957bed5"
+  version "1.0.1"
+  sha256 "9fdbf51f8b8abb20c545ebf484ef2da7ffcfe05eb4daf14acc751a2a11054955"
 
   url "https://github.com/mustafasahin0/ClipBar/releases/download/v#{version}/ClipBar-#{version}-universal.dmg"
   name "ClipBar"
