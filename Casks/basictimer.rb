@@ -1,6 +1,6 @@
 cask "basictimer" do
-  version "1.4.0"
-  sha256 "7484fea29a472e50b586d5e45ea627558f2c8954e708835bde0827bee9b7c2a9"
+  version "1.5.0"
+  sha256 "203f26f80414523a0c8f976a55ec05d34323a628972626f614d58eb052d69039"
 
   url "https://github.com/mustafasahin0/BasicTimer/releases/download/v#{version}/BasicTimer-#{version}-universal.dmg"
   name "BasicTimer"
