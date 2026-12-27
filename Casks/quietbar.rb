@@ -1,6 +1,6 @@
 cask "quietbar" do
-  version "1.1.0"
-  sha256 "426373bcb754b7229497b224c589c1ced67cd1b566fc89bd3950960e4d30da34"
+  version "1.1.1"
+  sha256 "d2fa4201f6459b48e58bc40dc3df57e55efa57a4f3c27cd1da734fd331b33dcc"
 
   url "https://github.com/mustafasahin0/QuietBar/releases/download/v#{version}/QuietBar-#{version}-universal.dmg"
   name "QuietBar"
